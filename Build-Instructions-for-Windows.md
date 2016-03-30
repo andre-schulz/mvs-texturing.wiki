@@ -6,7 +6,7 @@ Building MVS-Texturing on Windows is possible, but unsupported. There are a few 
 - Downgraded OpenMP 3.0+ code back to 2.0 because Visual Studio only supports OpenMP 2.0
 
 ## Requirements: ##
-- Visual Studio 2013 or newer
+- Visual Studio 2015 or newer
 - CMake 3.1 or newer
 
 ## Build instructions: ##
