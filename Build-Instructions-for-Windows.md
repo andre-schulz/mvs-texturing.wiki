@@ -6,14 +6,15 @@ Building MVS-Texturing on Windows is possible, but unsupported. There are a few 
 - Downgraded OpenMP 3.0+ code back to 2.0 because Visual Studio only supports OpenMP 2.0
 
 ## Requirements: ##
-- Visual Studio 2015 or newer
+- 64-bit Windows
+- Visual Studio 2015 (64-bit) or newer
 - CMake 3.1 or newer
 
 ## Build instructions: ##
 1. First, build MVE according to the [MVE build instructions for Windows](https://github.com/simonfuhrmann/mve/wiki/Build-Instructions-for-Windows)
 2. Pull from https://github.com/andre-schulz/mvs-texturing.git into a folder parallel to "mve". (i.e. if you cloned MVE into "/path/to/mve", then you should clone mvs-texturing into "/path/to/mvs-texturing")
 3. Switch to the "cmake" branch (respectively "remotes/origin/cmake")
-4. Run cmake in "mvs-texturing" folder
+4. Run cmake (configure + generate) in "mvs-texturing" folder
 5. Open "Texturing.sln"
 6. Set your desired solution configuration (you'll most likely want "Release")
 7. Build the solution
