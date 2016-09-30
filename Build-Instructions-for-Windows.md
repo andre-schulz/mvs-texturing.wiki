@@ -19,4 +19,4 @@ Building MVS-Texturing on Windows is possible, but unsupported. There are a few 
 6. Set your desired solution configuration (you'll most likely want "Release")
 7. Build the solution
 
-You can find the resulting binary in "apps/texrecon/<CMAKE_BUILD_TYPE>", where CMAKE_BUILD_TYPE is your chosen build type, i.e. one of { Release, Debug, RelWithDebInfo, MinSizeRel }.
+You can find the resulting binary in "apps/texrecon/&lt;CMAKE_BUILD_TYPE&gt;", where CMAKE_BUILD_TYPE is your chosen build type, i.e. one of { Release, Debug, RelWithDebInfo, MinSizeRel }.
